@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Secura — Secure Business Messenger</title>
+  <meta name="description" content="Secura — защищённый корпоративный мессенджер с E2E-шифрованием и звонками." />
+  <style>
+    :root { --bg:#071025; --card:#0b1a3a; --text:#e9eefc; --muted:#a9b4d6; --accent:#3aa0ff; --accent2:#3ff0d7; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:radial-gradient(1200px 600px at 20% 0%, #0b2a66, transparent), radial-gradient(1000px 500px at 80% 20%, #0a6a63, transparent), var(--bg); color:var(--text)}
+    .wrap{max-width:980px;margin:0 auto;padding:48px 20px}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+    .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2)); box-shadow:0 10px 30px rgba(58,160,255,.25)}
+    .pill{padding:8px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;color:var(--muted);font-size:13px;background:rgba(0,0,0,.15)}
+    h1{font-size:44px;line-height:1.05;margin:28px 0 12px}
+    p{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
+    .hero{margin-top:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .card{background:rgba(11,26,58,.72);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:18px;backdrop-filter: blur(10px); box-shadow:0 18px 60px rgba(0,0,0,.25)}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 16px;border-radius:14px;border:0;cursor:pointer;font-weight:700}
+    .primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#061022}
+    .secondary{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.16)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .feat{padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.10);background:rgba(0,0,0,.18)}
+    .feat b{display:block;margin-bottom:6px}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    a{color:inherit}
+    @media (max-width: 860px){ .hero{grid-template-columns:1fr} h1{font-size:38px} .grid{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><div class="logo"></div> Secura</div>
+      <div class="pill">E2E • Calls • Admin • RU/EN/UZ</div>
+    </div>
+
+    <h1>Защищённая коммуникация<br/>для бизнеса</h1>
+    <p>Secura — корпоративный мессенджер с end-to-end шифрованием, ролями в группах и аудиозвонками. Контроль, безопасность и простое внедрение.</p>
+
+    <div class="hero">
+      <div class="card">
+        <div class="cta">
+          <!-- ВСТАВЬ СЮДА ССЫЛКУ НА .EXE -->
+          <a class="btn primary" href="https://drive.google.com/uc?export=download&id=15dW77xT81gDlt8G4YGJTstumk2ZC-d4a">
+            Скачать для Windows (.exe)
+          </a>
+          <a class="btn secondary" href="#features">Посмотреть возможности</a>
+        </div>
+        <div style="margin-top:12px" class="small">
+          Рекомендуем: установщик с цифровой подписью. Версия: <span id="ver">1.0.0</span>
+        </div>
+      </div>
+
+      <div class="card" id="features">
+        <div class="grid">
+          <div class="feat"><b>E2E-чаты</b><span class="small">Приватность и индикатор защиты</span></div>
+          <div class="feat"><b>Группы и роли</b><span class="small">Создатель / модератор / участник</span></div>
+          <div class="feat"><b>WebRTC-звонки</b><span class="small">1-на-1 и групповые</span></div>
+          <div class="feat"><b>Админ-панель</b><span class="small">Пользователи, логи, Plus, email</span></div>
+        </div>
+          <div class="feat"><b>👥 Группы и роли</b><span class="small">Создатель / модератор / участник</span></div>
+          <div class="feat"><b>📞 WebRTC-звонки</b><span class="small">1-на-1 и групповые</span></div>
+          <div class="feat"><b>🛡️ Админ-панель</b><span class="small">Пользователи, логи, Plus, email</span></div>
+        </div>
+      </div>
+    </div>
+
+
+    <footer>
+      <div>© <span id="y"></span> Secura</div>
+      <div class="small">Политика • Условия • Контакты</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
